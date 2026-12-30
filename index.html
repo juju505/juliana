@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Interactive pet pictures</title>
+<meta name="claude:search" content="A one-page personal site with three interactive pet pictures: a magnifier, a then-and-now slider, and a photo with points to tap. A second section tells employers what the page shows about building with AI. White page with a dark red band. Portfolio, photo gallery.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Interactive pictures of my pets, and what building this page shows about how I work.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--
+  TO FINISH THIS PAGE
+  Words:  search for class="todo" and replace each <mark class="todo">…</mark> with your own text.
+  Photos: the files are in the images folder. To swap one, change its <img src="…"> and alt text.
+-->
+
+<header>
+  <p class="name">Juliana Hong</p>
+  <nav aria-label="Page sections">
+    <a href="#pictures">Pictures</a>
+    <a href="#work">How I work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="pictures">
+    <div class="intro">
+      <h1>Interactive pictures of my&nbsp;pets</h1>
+      <p>Each picture responds to you in a different way. Use a finger, a mouse, or the arrow keys.</p>
+    </div>
+
+    <figure class="wide">
+      <div class="frame" id="loupe">
+        <img src="images/kevin-cheetoh.jpg" alt="Kevin Cheetoh, an orange cat, standing beside a metal food bowl on a tile floor" draggable="false">
+        <button type="button" class="lens" aria-label="Magnifier. Use the arrow keys to move it."></button>
+      </div>
+      <figcaption>
+        <h2>Kevin Cheetoh, up close</h2>
+        <p>Kevin is clumsy and mischievous. Move the magnifier to inspect his whiskers, his fur, and his dinner.</p>
+      </figcaption>
+    </figure>
+
+    <div class="pair">
+      <figure>
+        <div class="frame tall" id="compare">
+          <img src="images/snowball-tie.jpg" alt="Snowball, a fluffy dog, sitting calmly on a rug in a blue floral tie" draggable="false">
+          <img class="top" src="images/snowball-yawn.jpg" alt="Snowball wrapped in a gray scarf and yawning widely" draggable="false">
+          <input id="split" type="range" min="0" max="100" value="50" aria-label="Share of the yawning photo shown">
+          <span class="handle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+        </div>
+        <figcaption>
+          <h2>Snowball, both sides</h2>
+          <p>Drag across the picture to compare. Snowball is a chiller, and he is sometimes gross.</p>
+        </figcaption>
+      </figure>
+
+      <figure>
+        <!-- Move a point by changing its left and top percentages. -->
+        <div class="frame tall" id="points">
+          <img src="images/max.jpg" alt="Max, a black and white cat, peering out of a red plaid blanket" draggable="false">
+          <button type="button" style="left:61%;top:37%" aria-controls="note-1" aria-label="First point"></button>
+          <button type="button" style="left:43%;top:21%" aria-controls="note-2" aria-label="Second point"></button>
+          <button type="button" style="left:45%;top:48%" aria-controls="note-3" aria-label="Third point"></button>
+        </div>
+        <figcaption>
+          <h2>Get to know Max</h2>
+          <div class="notes" aria-live="polite">
+            <p id="note-1">He is a little grumpy. Tap another point to learn more.</p>
+            <p id="note-2">He is beautiful.</p>
+            <p id="note-3">He is lovely.</p>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="inner">
+      <div class="lead">
+        <h2>What a page about my pets says about how I work</h2>
+        <p>I am a proficient vibe coder. I describe what I want in plain language and direct an AI coding tool to build it. I made this page that way, using Claude Code. These lines come from the brief I wrote, and you can check each one against the page in front of you.</p>
+      </div>
+
+      <div class="brief">
+        <article>
+          <blockquote>“plain HTML, CSS, and JavaScript”</blockquote>
+          <p>The page uses no framework and loads nothing from another site. An employer gets someone who sets a clear technical limit before the work starts.</p>
+        </article>
+        <article>
+          <blockquote>“It must look good on a phone.”</blockquote>
+          <p>The layout adapts to a small screen, and every picture works by touch. An employer gets someone who thinks about the people who will use the result.</p>
+        </article>
+        <article>
+          <blockquote>“Use only the facts I give you”</blockquote>
+          <p>AI tools can fill gaps with invented details. I had every gap marked for me to complete. An employer gets someone who puts accuracy rules around AI.</p>
+        </article>
+      </div>
+
+      <div class="more">
+        <h3>What I reviewed and changed</h3>
+        <p>The first draft used placeholder pictures. I replaced them with my own photos and supplied the facts about each pet, so nothing about them is made up. I ruled out photo editing, so you see my pets as they are. I also cut parts of the draft to keep the page focused.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <h2>Contact</h2>
+  <p>Reach me at <a href="mailto:jh5321@columbia.edu">jh5321@columbia.edu</a> or read my <mark class="todo">résumé or LinkedIn link</mark>.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
